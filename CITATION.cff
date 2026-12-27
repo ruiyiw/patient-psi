@@ -1,0 +1,75 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the PATIENT-Ψ paper below."
+title: "PATIENT-Ψ: Using Large Language Models to Simulate Patients for Training Mental Health Professionals"
+type: software
+repository-code: "https://github.com/ruiyiw/patient-psi"
+authors:
+  - given-names: Ruiyi
+    family-names: Wang
+  - given-names: Stephanie
+    family-names: Milani
+  - given-names: Jamie C.
+    family-names: Chiu
+  - given-names: Jiayin
+    family-names: Zhi
+  - given-names: Shaun M.
+    family-names: Eack
+  - given-names: Travis
+    family-names: Labrum
+  - given-names: Samuel M.
+    family-names: Murphy
+  - given-names: Nev
+    family-names: Jones
+  - given-names: Kate V.
+    family-names: Hardy
+  - given-names: Hong
+    family-names: Shen
+  - given-names: Fei
+    family-names: Fang
+  - given-names: Zhiyu
+    family-names: Chen
+keywords:
+  - large language models
+  - patient simulation
+  - mental health
+  - cognitive behavioral therapy
+  - LLM agents
+preferred-citation:
+  type: conference-paper
+  title: "PATIENT-Ψ: Using Large Language Models to Simulate Patients for Training Mental Health Professionals"
+  authors:
+    - given-names: Ruiyi
+      family-names: Wang
+    - given-names: Stephanie
+      family-names: Milani
+    - given-names: Jamie C.
+      family-names: Chiu
+    - given-names: Jiayin
+      family-names: Zhi
+    - given-names: Shaun M.
+      family-names: Eack
+    - given-names: Travis
+      family-names: Labrum
+    - given-names: Samuel M.
+      family-names: Murphy
+    - given-names: Nev
+      family-names: Jones
+    - given-names: Kate V.
+      family-names: Hardy
+    - given-names: Hong
+      family-names: Shen
+    - given-names: Fei
+      family-names: Fang
+    - given-names: Zhiyu
+      family-names: Chen
+  collection-title: "Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing"
+  conference:
+    name: "EMNLP 2024"
+  publisher:
+    name: "Association for Computational Linguistics"
+  start: 12772
+  end: 12797
+  year: 2024
+  month: 11
+  doi: "10.18653/v1/2024.emnlp-main.711"
+  url: "https://aclanthology.org/2024.emnlp-main.711"
